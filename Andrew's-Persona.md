@@ -2,8 +2,10 @@ Andrew, age 22 is the CEO of a multibillion dollar company in New York that spec
 
 # Scenario
 
-Andrew has decided he wants to retire and have a family. He needs to find the perfect candidate for the CEO position. He does not think that the next highest position in the company should be CEO but everyone should have a chance. He wants all his branches to have an election to see which candidate should become the future CEO. He wants to find the best candidate in each branch and to select a winner from these branches. Andrew also does not want each branch to hold one type of election but instead multiple different types. 
+Andrew has decided he wants to retire and have a family. He needs to find the perfect candidate for the CEO position. He does not think that the next highest position in the company should be CEO but everyone should have a chance. He wants all his branches to have an election to see which candidate should become the future CEO. He wants to find the best candidate(s) (in case of ties) in each branch and to select a winner from these branches. Andrew also does not want each branch to hold one type of election but instead multiple different types. 
 
 # User stories
 
-1. 
+1. As a user, I want to be able to choose the voting system.
+2. As a user, I want to be able to find winner of the election.
+3. As a user, I want to be able to find any potential ties. 
