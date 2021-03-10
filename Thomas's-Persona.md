@@ -15,6 +15,8 @@ On the day of the election, the students submit their votes through a google for
 
 1. As a student election organizer, I want to see in terminal updates to track how each vote is being counted. It is important to me because I value the integrity of my elections.
 
-2. As a student and election organizer, I want to be able to use different systems of voting at the same time. Sometimes I may want to see the results of multiple systems of voting to see what system best represents my community.
+2. As a student election organizer, I want to be able to use different systems of voting at the same time. Sometimes I may want to see the results of multiple systems of voting to see what system best represents my community.
 
 3. As a student election organizer, I want to be able to have VoteLib handle the real-time voting process as votes are submitted so that I don’t have to convert a google form into a CSV.
+
+4. As a student election organizer, I want to be able to randomize the use of voting systems to defeat strategizing.
