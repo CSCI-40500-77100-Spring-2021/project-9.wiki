@@ -13,6 +13,8 @@ It is:
 
 # Endpoints
 
+Service address: `143.244.222.9`
+
 No authentication is required.
 
 ## POST /record
