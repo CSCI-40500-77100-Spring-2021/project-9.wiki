@@ -1,6 +1,4 @@
-# Security & Privacy
-
-## API authentication
+# API Authentication
 
 We added authentication to the telemetry service's sensitive endpoints, like /drop and /data.
 
