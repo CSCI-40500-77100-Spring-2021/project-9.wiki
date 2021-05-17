@@ -15,10 +15,10 @@ It is:
 
 Service address: `143.244.222.9`
 
-No authentication is required.
-
 ## POST /record
 Records a single usage of votelib.
+
+**Authentication**: None
 
 **Parameters**:
 * method (string): voting method used
@@ -31,10 +31,15 @@ Records a single usage of votelib.
 * 405: invalid HTTP method, be sure to use POST
 
 ## GET /data
+
 Returns a JSON object of usage data.
+
+**Authentication**: Required
 
 ## GET /drop
 Deletes all telemetry data.
+
+**Authentication**: Required
 
 
 # Diagram definition
