@@ -4,6 +4,6 @@
 
 [Recent test run](https://github.com/CSCI-40500-77100-Spring-2021/project-9/runs/2652108890?check_suite_focus=true)
 
-[badge](FIX ME)
+[badge](https://github.com/CSCI-40500-77100-Spring-2021/project-9/actions/workflows/votelib.yml/badge.svg)
 
 
