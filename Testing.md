@@ -6,4 +6,6 @@
 
 [badge](https://github.com/CSCI-40500-77100-Spring-2021/project-9/actions/workflows/votelib.yml/badge.svg)
 
+[badge in readme](https://github.com/CSCI-40500-77100-Spring-2021/project-9#readme)
+
 
